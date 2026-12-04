@@ -17,6 +17,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v5.3.0b2 | [`v5.3.0b2`](https://github.com/chainguard-actions/typst-community-setup-typst/tree/v5.3.0b2) | [`727aece`](https://github.com/typst-community/setup-typst/commit/727aeceb08573f1484fc2a486fd01c0df0a012a1) | — |
 | v5.3.1 | [`v5.3.1`](https://github.com/chainguard-actions/typst-community-setup-typst/tree/v5.3.1) | [`6a2cfaf`](https://github.com/typst-community/setup-typst/commit/6a2cfaf0b28d636b00148f965e315bae81079aaa) | [`HARDENING.md`](https://github.com/chainguard-actions/typst-community-setup-typst/blob/v5.3.1/HARDENING.md) |
 | v5.3.2 | [`v5.3.2`](https://github.com/chainguard-actions/typst-community-setup-typst/tree/v5.3.2) | [`00ad633`](https://github.com/typst-community/setup-typst/commit/00ad6338f0b34724ea002136bfb701a6c18585b0) | [`HARDENING.md`](https://github.com/chainguard-actions/typst-community-setup-typst/blob/v5.3.2/HARDENING.md) |
+| v5.3.3 | [`v5.3.3`](https://github.com/chainguard-actions/typst-community-setup-typst/tree/v5.3.3) | [`fbac17e`](https://github.com/typst-community/setup-typst/commit/fbac17edf51dfb2f55acc53e0519c58fc4c9f597) | [`HARDENING.md`](https://github.com/chainguard-actions/typst-community-setup-typst/blob/v5.3.3/HARDENING.md) |
 
 ## Privacy
 
