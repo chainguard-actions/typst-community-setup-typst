@@ -1,6 +1,16 @@
 {
   "owner": "typst-community",
   "repo": "setup-typst",
-  "version": "",
-  "url": "https://github.com/typst-community/setup-typst"
+  "version": "v5.3.3",
+  "commit_sha": "fbac17edf51dfb2f55acc53e0519c58fc4c9f597",
+  "url": "https://github.com/typst-community/setup-typst",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/typst-community/setup-typst/v5.3.3/sha256-f66364a8ab0c90aadd61ced1b0175cbc66a4c9cac97bcd3a45c357e38a8ad86b.tar.gz",
+    "sha256": "f66364a8ab0c90aadd61ced1b0175cbc66a4c9cac97bcd3a45c357e38a8ad86b",
+    "size_bytes": 815118
+  }
 }
